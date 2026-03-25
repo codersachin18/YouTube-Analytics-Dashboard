@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Youtube Insights — YouTube Competitor Analytics",
   description: "Analyze any YouTube channel instantly. See what's crushing it this month.",
   icons: {
-    icon: "/favicon.svg",
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     shortcut: "/favicon.svg",
   },
 };

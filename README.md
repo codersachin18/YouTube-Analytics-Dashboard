@@ -4,6 +4,33 @@ A clean, modern SaaS-style dashboard to analyze any YouTube channel instantly. P
 
 ---
 
+## Screenshots
+
+**Desktop**
+
+<table>
+  <tr>
+    <td><a href="public/screenshots/desktop1.png"><img src="public/screenshots/desktop1.png" width="200"/></a></td>
+    <td><a href="public/screenshots/desktop2.png"><img src="public/screenshots/desktop2.png" width="200"/></a></td>
+    <td><a href="public/screenshots/desktop3.png"><img src="public/screenshots/desktop3.png" width="200"/></a></td>
+    <td><a href="public/screenshots/desktop4.png"><img src="public/screenshots/desktop4.png" width="200"/></a></td>
+    <td><a href="public/screenshots/desktop5.png"><img src="public/screenshots/desktop5.png" width="200"/></a></td>
+  </tr>
+</table>
+
+**Mobile**
+
+<table>
+  <tr>
+    <td><a href="public/screenshots/mobile1.png"><img src="public/screenshots/mobile1.png" width="120"/></a></td>
+    <td><a href="public/screenshots/mobile2.png"><img src="public/screenshots/mobile2.png" width="120"/></a></td>
+    <td><a href="public/screenshots/mobile3.png"><img src="public/screenshots/mobile3.png" width="120"/></a></td>
+    <td><a href="public/screenshots/mobile4.png"><img src="public/screenshots/mobile4.png" width="120"/></a></td>
+  </tr>
+</table>
+
+---
+
 ## What It Does
 
 - **Channel Analysis** — paste any YouTube channel URL or handle and fetch live data via the YouTube Data API v3
