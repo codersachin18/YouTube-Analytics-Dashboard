@@ -103,6 +103,15 @@ export default function Home() {
 
     return (
       <div className="flex flex-col lg:flex-row gap-5">
+        {/* Right panel — shows ABOVE video grid on mobile, right side on desktop */}
+        <div className="w-full lg:hidden space-y-4">
+          <ChannelProfile channel={channelData} />
+          <ChannelAnalyticsPanel channel={channelData} />
+          {topVideo && <TopVideoSpotlight video={topVideo} onViewAll={() => handleViewChange("top-videos")} />}
+          <AchievementsPanel channel={channelData} />
+        </div>
+
+        {/* Main column */}
         <div className="flex-1 min-w-0 space-y-5">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
             <OverviewStats channel={channelData} timePeriod={activeTab} />
@@ -110,7 +119,9 @@ export default function Home() {
           </div>
           <VideoGrid videos={channelData.videos} channel={channelData} />
         </div>
-        <div className="w-full lg:w-72 lg:flex-shrink-0 space-y-4">
+
+        {/* Right panel — desktop only */}
+        <div className="hidden lg:block w-72 flex-shrink-0 space-y-4">
           <ChannelProfile channel={channelData} />
           <ChannelAnalyticsPanel channel={channelData} />
           {topVideo && <TopVideoSpotlight video={topVideo} onViewAll={() => handleViewChange("top-videos")} />}
@@ -127,7 +138,7 @@ export default function Home() {
       <div className="flex-1 flex flex-col min-w-0 overflow-hidden">
         <header className="flex-shrink-0 flex items-center justify-between px-4 lg:px-6 py-3 lg:py-4 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 z-10">
           <div>
-            <h1 className="text-sm lg:text-base font-bold text-gray-900 dark:text-white">YouTube Analytics</h1>
+            <h1 className="text-sm lg:text-base font-bold text-gray-900 dark:text-white">Competitor Analytics</h1>
             <p className="text-[10px] lg:text-xs text-gray-400 hidden sm:block">Competitor intelligence dashboard</p>
           </div>
           <div className="flex items-center gap-2 lg:gap-3">
