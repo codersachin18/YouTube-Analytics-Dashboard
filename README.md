@@ -31,6 +31,21 @@ A clean, modern SaaS-style dashboard to analyze any YouTube channel instantly. P
 
 ---
 
+## Built With
+
+| Layer | Technology |
+|---|---|
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 |
+| Charts | Recharts |
+| Icons | Lucide React |
+| API Backend | Next.js API Routes (serverless) |
+| Data Source | YouTube Data API v3 (official) |
+| Deployment | Vercel |
+
+---
+
 ## What It Does
 
 - **Channel Analysis** — paste any YouTube channel URL or handle and fetch live data via the YouTube Data API v3
